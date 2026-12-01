@@ -274,7 +274,7 @@ You can use [qBittorrent](https://www.qbittorrent.org/) to stream a video you're
 - **Plex**
   - [Plex to AniList Sync](https://github.com/RickDB/PlexAniSync)
   - [PlexAniSync-Mappings](https://github.com/mizz141/PlexAniSync-Mappings)
-  - [Maintainerr](https://github.com/jorenn92/Maintainerr)
+  - [Maintainerr](https://github.com/Maintainerr/Maintainerr)
 - [Seanime](https://seanime.rahim.app/) :ic-baseline-window::ic-baseline-apple::mingcute-linux-fill: [:mdi-github:](https://github.com/5rahim/seanime)
 - [Shoko Anime](https://shokoanime.com/) :ic-baseline-window::ic-baseline-apple::mingcute-linux-fill:
   - [Shokofin](https://github.com/ShokoAnime/Shokofin)
